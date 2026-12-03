@@ -206,6 +206,18 @@
       "websiteUrl": "https://mori-cam.tndud2503.chatgpt.site/"
     },
     {
+      "id": "mirror-focus",
+      "name": "화장거울",
+      "category": "product",
+      "categoryLabel": "제품·서비스",
+      "description": "카메라로 얼굴을 비추고 눈·눈썹·코·입술을 확대해 좌우·상하로 나란히 비교하며 화장을 돕는 Android 거울 앱",
+      "detailPath": "./projects/mirror-focus.html",
+      "cardLabel": "Android · Google Play 출시",
+      "operationalStatus": "서비스 중",
+      "externalUrl": "https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR"
+    },
+    {
       "id": "coteepet",
       "name": "COTEEPET",
       "category": "product",
