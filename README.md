@@ -36,7 +36,7 @@ Windows에서는 `run_local_preview.bat`를 더블클릭해도 됩니다. macOS/
 - [USED PICK](https://tndud2505-ops.github.io/Career_Profile/projects/used-market-agent.html) — **서비스 중 · 웹 · Android 출시**. 여러 중고 플랫폼의 PC 부품 매물을 통합 검색하고 모델별 시세·가격 추이·부품 조합 비용을 비교하는 웹·Android 서비스. [공개 링크 ↗](https://www.used-pick.com/) · [Google Play ↗](https://play.google.com/store/apps/details?id=com.usedpick.app)
 - [우리여정](https://tndud2505-ops.github.io/Career_Profile/projects/dulharu.html) — **서비스 중 · Android · Google Play 출시**. 가족과 사진·글·장소를 함께 기록하고 달력과 추억 지도에서 다시 찾아보는 Google Play 출시 Android 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=app.dulharu.couple)
 - [MORI CAM](https://tndud2505-ops.github.io/Career_Profile/projects/mori-cam.html) — **서비스 중 · Android · Google Play 정식 출시**. 사진 촬영에 컬러·필름 효과를 적용하고 네컷 사진을 저장·공유하는 Android 카메라 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.moricam.app&hl=ko&gl=KR) · [앱 소개 ↗](https://mori-cam.tndud2503.chatgpt.site/)
-- [화장거울](https://tndud2505-ops.github.io/Career_Profile/projects/mirror-focus.html) — **서비스 중 · Android · Google Play 출시**. 카메라로 얼굴을 비추고 눈·눈썹·코·입술을 확대해 좌우·상하로 나란히 비교하며 화장을 돕는 Android 거울 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR)
+- [화장거울](https://tndud2505-ops.github.io/Career_Profile/projects/mirror-focus.html) — **서비스 중 · Android · Google Play 출시**. 카메라로 눈·눈썹·코·입술을 확대하고 양쪽 눈이나 눈썹을 한 화면에서 비교하는 Android 거울 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR)
 
 ### 폐기
 

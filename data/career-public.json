@@ -210,7 +210,7 @@
       "name": "화장거울",
       "category": "product",
       "categoryLabel": "제품·서비스",
-      "description": "카메라로 얼굴을 비추고 눈·눈썹·코·입술을 확대해 좌우·상하로 나란히 비교하며 화장을 돕는 Android 거울 앱",
+      "description": "카메라로 눈·눈썹·코·입술을 확대하고 양쪽 눈이나 눈썹을 한 화면에서 비교하는 Android 거울 앱",
       "detailPath": "./projects/mirror-focus.html",
       "cardLabel": "Android · Google Play 출시",
       "operationalStatus": "서비스 중",
