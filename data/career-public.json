@@ -145,7 +145,7 @@
     },
     {
       "id": "train-gallery",
-      "name": "Train Gallery",
+      "name": "트레인갤러리 (Train Gallery)",
       "category": "product",
       "categoryLabel": "제품·서비스",
       "description": "운동 영상을 날짜별 달력에 기록하고 태그·즐겨찾기로 모아, 구간·자막·스티커를 편집해 선택한 영상으로 브이로그를 만드는 모바일 앱",
@@ -207,10 +207,10 @@
     },
     {
       "id": "mirror-focus",
-      "name": "화장거울",
+      "name": "미러루",
       "category": "product",
       "categoryLabel": "제품·서비스",
-      "description": "카메라로 눈·눈썹·코·입술을 확대하고 양쪽 눈이나 눈썹을 한 화면에서 비교하는 Android 거울 앱",
+      "description": "미러루(Mirroru, 기존 화장거울)는 카메라로 눈·눈썹·코·입술을 확대하고 양쪽 눈이나 눈썹을 한 화면에서 비교하는 Android 거울 앱",
       "detailPath": "./projects/mirror-focus.html",
       "cardLabel": "Android · Google Play 출시",
       "operationalStatus": "서비스 중",
