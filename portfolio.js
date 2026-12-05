@@ -13,36 +13,33 @@
   let intro;
   let observer;
 
-  const projectPicker = $('.project-picker');
-  if (projectPicker) {
+  const projectStatuses = $('.project-statuses');
+  if (projectStatuses) {
     const projectCards = [...document.querySelectorAll('#project-panel .project-card')];
-    const statuses = [...projectPicker.querySelectorAll('.project-statuses button')];
-    const shortcuts = projectPicker.querySelector('.project-jumps');
+    const statuses = [...projectStatuses.querySelectorAll('button')];
+    const projectCount = $('#project-count');
 
-    function showProjectShortcuts(selected) {
-      statuses.forEach(status => status.setAttribute('aria-pressed', String(status === selected)));
-      const label = selected.textContent;
-      const buttons = projectCards
-        .filter(card => card.querySelector('.project-card-meta--status')?.textContent.split(' · ')[0].trim() === label)
-        .map(card => {
-          const title = card.querySelector('h3');
-          const button = document.createElement('button');
-          button.type = 'button';
-          button.textContent = title.textContent;
-          button.addEventListener('click', () => {
-            title.tabIndex = -1;
-            title.focus({preventScroll:true});
-            card.scrollIntoView({block:'start',behavior:reduced.matches ? 'instant' : 'smooth'});
-          });
-          return button;
-        });
-      shortcuts.replaceChildren(...buttons);
-      shortcuts.scrollLeft = 0;
+    function showProjects(selected) {
+      for (const status of statuses) {
+        status.setAttribute('aria-pressed', String(status === selected));
+      }
+      let visibleCount = 0;
+      for (const card of projectCards) {
+        const label = card.querySelector('.project-card-meta--status')?.textContent.split(' · ')[0].trim();
+        card.hidden = label !== selected.textContent;
+        visibleCount += Number(!card.hidden);
+      }
+      projectCount.textContent = `${visibleCount}개 프로젝트`;
     }
 
-    statuses.forEach(status => status.addEventListener('click', () => showProjectShortcuts(status)));
-    showProjectShortcuts(statuses[0]);
-    projectPicker.hidden = false;
+    for (const status of statuses) {
+      status.addEventListener('click', () => {
+        showProjects(status);
+        window.scrollTo({top:0,behavior:'instant'});
+      });
+    }
+    showProjects(statuses[0]);
+    projectStatuses.hidden = false;
   }
 
   function cleanup() {

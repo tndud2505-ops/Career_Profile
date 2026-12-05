@@ -283,7 +283,6 @@ footer{display:flex;justify-content:flex-end;border-top:1px solid var(--line);pa
 }
 
 .project-card {
-  scroll-margin-top: 47px;
   border-color: #c7d0bb;
   background: #fcfbf4;
 }
@@ -292,7 +291,7 @@ footer{display:flex;justify-content:flex-end;border-top:1px solid var(--line);pa
   border-color: var(--green);
 }
 
-.project-picker {
+.project-statuses {
   position: sticky;
   top: 88px;
   z-index: 2;
@@ -304,19 +303,11 @@ footer{display:flex;justify-content:flex-end;border-top:1px solid var(--line);pa
   background: var(--paper);
 }
 
-.project-statuses {
-  display: flex;
-  flex: 0 0 auto;
-  gap: clamp(2px, .6vw, 7px);
-  padding-inline-end: clamp(3px, .7vw, 9px);
-  border-inline-end: 1px solid var(--line);
-}
-
-.project-statuses button,
-.project-jumps button {
+.project-statuses button {
   min-height: 40px;
   padding-inline: 8px;
   border: 0;
+  border-bottom: 2px solid transparent;
   background: none;
   color: var(--green);
   font-size: 14px;
@@ -325,38 +316,9 @@ footer{display:flex;justify-content:flex-end;border-top:1px solid var(--line);pa
   cursor: pointer;
 }
 
-.project-statuses button {
-  border-bottom: 2px solid transparent;
-}
-
 .project-statuses button[aria-pressed="true"] {
   border-bottom-color: var(--green);
   color: var(--ink);
-}
-
-.project-jumps {
-  flex: 1 1 auto;
-  flex-wrap: nowrap;
-  justify-content: flex-start;
-  min-width: 0;
-  gap: 3px;
-  overflow-x: auto;
-  overscroll-behavior-inline: contain;
-  scrollbar-width: thin;
-  scrollbar-color: #9ba892 transparent;
-}
-
-.project-jumps button {
-  flex: 0 0 auto;
-  border-radius: 3px;
-}
-
-.project-jumps button:hover {
-  background: #fff1cf;
-}
-
-.project-jumps button:focus-visible {
-  outline-offset: -2px;
 }
 
 .project-photo {
@@ -506,15 +468,14 @@ footer{display:flex;justify-content:flex-end;border-top:1px solid var(--line);pa
     margin-bottom: 10px;
   }
 
-  .project-picker {
+  .project-statuses {
     top: 76px;
     margin-bottom: 14px;
   }
 
-  .project-statuses button,
-  .project-jumps button {
-    padding-inline: 5px;
-    font-size: 12px;
+  .project-statuses button {
+    padding-inline: 7px;
+    font-size: 13px;
   }
 
   .project-card-body h3 {
