@@ -13,6 +13,38 @@
   let intro;
   let observer;
 
+  const projectPicker = $('.project-picker');
+  if (projectPicker) {
+    const projectCards = [...document.querySelectorAll('#project-panel .project-card')];
+    const statuses = [...projectPicker.querySelectorAll('.project-statuses button')];
+    const shortcuts = projectPicker.querySelector('.project-jumps');
+
+    function showProjectShortcuts(selected) {
+      statuses.forEach(status => status.setAttribute('aria-pressed', String(status === selected)));
+      const label = selected.textContent;
+      const buttons = projectCards
+        .filter(card => card.querySelector('.project-card-meta--status')?.textContent.split(' · ')[0].trim() === label)
+        .map(card => {
+          const title = card.querySelector('h3');
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.textContent = title.textContent;
+          button.addEventListener('click', () => {
+            title.tabIndex = -1;
+            title.focus({preventScroll:true});
+            card.scrollIntoView({block:'start',behavior:reduced.matches ? 'instant' : 'smooth'});
+          });
+          return button;
+        });
+      shortcuts.replaceChildren(...buttons);
+      shortcuts.scrollLeft = 0;
+    }
+
+    statuses.forEach(status => status.addEventListener('click', () => showProjectShortcuts(status)));
+    showProjectShortcuts(statuses[0]);
+    projectPicker.hidden = false;
+  }
+
   function cleanup() {
     intro?.kill();
     observer?.disconnect();

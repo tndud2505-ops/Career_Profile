@@ -38,16 +38,16 @@ Windows에서는 `run_local_preview.bat`를 더블클릭해도 됩니다. macOS/
 - [MORI CAM](https://tndud2505-ops.github.io/Career_Profile/projects/mori-cam.html) — **서비스 중 · Android · Google Play 정식 출시**. 사진 촬영에 컬러·필름 효과를 적용하고 네컷 사진을 저장·공유하는 Android 카메라 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.moricam.app&hl=ko&gl=KR) · [앱 소개 ↗](https://mori-cam.tndud2503.chatgpt.site/)
 - [미러루](https://tndud2505-ops.github.io/Career_Profile/projects/mirror-focus.html) — **서비스 중 · Android · Google Play 출시**. 카메라로 눈·눈썹·코·입술을 확대하고 양쪽 눈이나 눈썹을 한 화면에서 비교하는 Android 거울 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR)
 
-### 폐기
+### 서비스 중지
 
-- [COTEEPET](https://tndud2505-ops.github.io/Career_Profile/projects/coteepet.html) — **폐기 · 웹 카탈로그**. Codex Pet 캐릭터를 검색하고 9가지 동작 미리보기·패키지 업로드·무료 다운로드를 제공하는 웹 카탈로그. [과거 사이트 ↗](https://coteepet.com/)
-- [EMOTOWN](https://tndud2505-ops.github.io/Career_Profile/projects/emotown.html) — **폐기 · 웹 갤러리**. 디자인 작업용 이모티콘 세트를 검색·분류하고 무료 다운로드와 제작자 이미지·ZIP 업로드를 제공하는 웹 갤러리. [과거 사이트 ↗](https://emotown.com/)
+- [COTEEPET](https://tndud2505-ops.github.io/Career_Profile/projects/coteepet.html) — **서비스 중지 · 웹 카탈로그**. Codex Pet 캐릭터를 검색하고 9가지 동작 미리보기·패키지 업로드·무료 다운로드를 제공하는 웹 카탈로그. [과거 사이트 ↗](https://coteepet.com/)
+- [EMOTOWN](https://tndud2505-ops.github.io/Career_Profile/projects/emotown.html) — **서비스 중지 · 웹 갤러리**. 디자인 작업용 이모티콘 세트를 검색·분류하고 무료 다운로드와 제작자 이미지·ZIP 업로드를 제공하는 웹 갤러리. [과거 사이트 ↗](https://emotown.com/)
 
-### 검토 중
+### 서비스 예정
 
-- [Virtual MCU Training Environment](https://tndud2505-ops.github.io/Career_Profile/projects/virtual-mcu.html) — **검토 중 · 웹 실습 도구**. C 펌웨어·DC 모터 회로·센서 입력을 연결하고, 레지스터와 학습 문서로 제어 흐름을 익히는 브라우저 실습 서비스. [검토용 화면 ↗](https://virtual-mcu-training-env.pages.dev/) · [검토용 사용 안내 ↗](https://virtual-mcu-training-env.pages.dev/docs/unified-dc-motor-trainer-guide.html)
-- [대화 분석](https://tndud2505-ops.github.io/Career_Profile/projects/saigyeol-chat-analysis.html) — **검토 중 · 개발 중 · 앱**. 카카오톡 TXT에서 참여자별 통계·표현 신호·대화 연결과 원문 근거를 보여주는 개발 중인 앱.
-- [Doll Toss](https://tndud2505-ops.github.io/Career_Profile/projects/doll-toss.html) — **검토 중 · 개발 중 · 3D 게임**. 3D 집게를 조작해 인형을 뽑고 스테이지와 인형 도감을 진행하는 개발 중인 인형뽑기 게임.
+- [Virtual MCU Training Environment](https://tndud2505-ops.github.io/Career_Profile/projects/virtual-mcu.html) — **서비스 예정 · 웹 실습 도구**. C 펌웨어·DC 모터 회로·센서 입력을 연결하고, 레지스터와 학습 문서로 제어 흐름을 익히는 브라우저 실습 서비스. [검토용 화면 ↗](https://virtual-mcu-training-env.pages.dev/) · [검토용 사용 안내 ↗](https://virtual-mcu-training-env.pages.dev/docs/unified-dc-motor-trainer-guide.html)
+- [대화 분석](https://tndud2505-ops.github.io/Career_Profile/projects/saigyeol-chat-analysis.html) — **서비스 예정 · 개발 중 · 앱**. 카카오톡 TXT에서 참여자별 통계·표현 신호·대화 연결과 원문 근거를 보여주는 개발 중인 앱.
+- [Doll Toss](https://tndud2505-ops.github.io/Career_Profile/projects/doll-toss.html) — **서비스 예정 · 개발 중 · 3D 게임**. 3D 집게를 조작해 인형을 뽑고 스테이지와 인형 도감을 진행하는 개발 중인 인형뽑기 게임.
 
 이 저장소에는 개인 비밀번호, API 키, 계좌 정보, `.env` 파일을 넣지 않습니다. 공개 데이터는 `data/career-public.json`에서 관리합니다.
 

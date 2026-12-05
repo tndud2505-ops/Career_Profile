@@ -1,12 +1,16 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="canonical" href="https://tndud2505-ops.github.io/Career_Profile/"><meta name="description" content="김수영의 임베디드 소프트웨어 개발 경력과 개인 프로젝트를 소개합니다."><title>김수영 | 임베디드 SW 개발자</title><link rel="icon" href="assets/profile-header-thumb.png"><link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="portfolio.css?v=20261115a"><script src="vendor/gsap.min.js" defer></script><script src="portfolio.js?v=20261013b" defer></script></head><body>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="canonical" href="https://tndud2505-ops.github.io/Career_Profile/"><meta name="description" content="김수영의 임베디드 소프트웨어 개발 경력과 개인 프로젝트를 소개합니다."><title>김수영 | 임베디드 SW 개발자</title><link rel="icon" href="assets/profile-header-thumb.png"><link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="portfolio.css?v=20261205-photo-memo"><script src="vendor/gsap.min.js" defer></script><script src="portfolio.js?v=20261205-notes" defer></script></head><body>
 <a class="skip-link" href="#content">본문으로 건너뛰기</a>
 <div class="reading-progress" aria-hidden="true"></div>
 <header class="site-header"><div class="header-inner container"><nav aria-label="주요 메뉴"><a href="#profile">소개</a><a href="#projects">개인 프로젝트</a><a href="#experience">실무 경력</a><a href="#activities">외부활동 및 수상경력</a></nav></div></header>
 <main id="content" tabindex="-1"><section id="profile" class="hero container" aria-labelledby="hero-title">
-  <figure class="hero-photo"><img src="assets/profile-focus-photo.png" width="1254" height="1254" alt="야외 코트에서 슛에 집중하는 김수영의 뒷모습" fetchpriority="high"><span class="photo-curtain" aria-hidden="true"></span></figure>
+  <div class="hero-art">
+    <span class="hero-court" aria-hidden="true"></span>
+    <figure class="hero-photo"><img src="assets/profile-focus-photo.png" width="1254" height="1254" alt="야외 코트에서 슛에 집중하는 김수영의 뒷모습" fetchpriority="high"><span class="photo-curtain" aria-hidden="true"></span></figure>
+    <img class="hero-sticker" src="assets/basketball-sticker.webp" width="360" height="360" alt="">
+  </div>
   <div class="hero-copy">
-    <h1 id="hero-title"><span class="line-mask"><span class="hero-line">항상 공부하는 임베디드 SW 개발자입니다.</span></span></h1>
+    <h1 id="hero-title"><span class="line-mask"><span class="hero-line">항상 공부하는 <span class="hero-role">임베디드 SW 개발자입니다.</span></span></span></h1>
     <dl class="profile-facts">
       <div><dt>이름</dt><dd>김수영 · <span lang="en">KIM SUYOUNG</span></dd></div>
       <div><dt>취미</dt><dd>농구 · 권투 · 개인 개발</dd></div>
@@ -25,6 +29,14 @@
           </div>
 
           <p id="project-count" class="project-count" role="status">12개 프로젝트</p>
+          <div class="project-picker" hidden>
+            <div class="project-statuses" role="group" aria-label="프로젝트 상태">
+              <button type="button" aria-pressed="true">서비스 중</button>
+              <button type="button" aria-pressed="false">서비스 중지</button>
+              <button type="button" aria-pressed="false">서비스 예정</button>
+            </div>
+            <nav class="project-jumps" aria-label="프로젝트 바로가기"></nav>
+          </div>
           <div
             id="project-panel"
             class="project-card-grid"
@@ -36,7 +48,9 @@
                 href="./projects/k-stock.html"
                 aria-label="K Stock 상세 보기"
               >
-                <img width="2370" height="1097" src="./assets/kstock_chart_20261003.jpg" alt="K Stock 종목 상세 차트" loading="lazy" />
+                <span class="project-photo">
+                  <img width="2370" height="1097" src="./assets/kstock_chart_20261003.jpg" alt="K Stock 종목 상세 차트" loading="lazy" />
+                </span>
               </a>
               <div class="project-card-body">
                 <p class="project-card-meta project-card-meta--status">서비스 중 · 웹 서비스</p>
@@ -59,11 +73,13 @@
                 href="./projects/train-gallery.html"
                 aria-label="트레인갤러리 상세 보기"
               >
-                <img width="1080" height="2400"
-                  src="./assets/train_gallery_vlog_20261027.png"
-                  alt="Train Gallery에서 예시 운동 영상을 연결하고 자막·이모티콘을 더한 브이로그 편집 화면"
-                  loading="lazy"
-                />
+                <span class="project-photo">
+                  <img width="1080" height="2400"
+                    src="./assets/train_gallery_vlog_20261027.png"
+                    alt="Train Gallery에서 예시 운동 영상을 연결하고 자막·이모티콘을 더한 브이로그 편집 화면"
+                    loading="lazy"
+                  />
+                </span>
               </a>
               <div class="project-card-body">
                 <p class="project-card-meta project-card-meta--status">서비스 중 · Android · Google Play 출시</p>
@@ -82,13 +98,15 @@
                 href="./projects/jira-mini.html"
                 aria-label="Jira Obsidian 상세 보기"
               >
-                <img width="1536" height="711"
-                  src="./assets/jira_obsidian_detail_20260909.png"
+                <span class="project-photo">
+                  <img width="1536" height="711"
+                    src="./assets/jira_obsidian_detail_20260909.png"
 
 
-                  alt="Jira Obsidian 이슈 목록, 관계 맵, 읽기 전용 상세 패널 화면"
-                  loading="lazy"
-                />
+                    alt="Jira Obsidian 이슈 목록, 관계 맵, 읽기 전용 상세 패널 화면"
+                    loading="lazy"
+                  />
+                </span>
               </a>
               <div class="project-card-body">
                 <p class="project-card-meta project-card-meta--status">서비스 중 · Jira 앱</p>
@@ -108,7 +126,9 @@
                 href="./projects/used-market-agent.html"
                   aria-label="USED PICK 상세 보기"
               >
-                <img width="2351" height="1097" src="./assets/usedpick_parts_20261003.jpg" alt="USED PICK PC 부품 검색" loading="lazy" />
+                <span class="project-photo">
+                  <img width="2351" height="1097" src="./assets/usedpick_parts_20261003.jpg" alt="USED PICK PC 부품 검색" loading="lazy" />
+                </span>
               </a>
               <div class="project-card-body">
                 <p class="project-card-meta project-card-meta--status">서비스 중 · 웹 · Android 출시</p>
@@ -124,7 +144,9 @@
 
 <article class="project-card project-card--mobile" data-project-category="product" data-career-project-id="dulharu">
               <a class="project-card-media" href="./projects/dulharu.html" aria-label="우리여정 상세 보기">
-                <img width="1080" height="2340" src="./assets/woori_journey_home_20261024.png" alt="우리여정 홈에서 배경 사진과 함께한 날짜를 확인하는 화면" loading="lazy" />
+                <span class="project-photo">
+                  <img width="1080" height="2340" src="./assets/woori_journey_home_20261024.png" alt="우리여정 홈에서 배경 사진과 함께한 날짜를 확인하는 화면" loading="lazy" />
+                </span>
               </a>
               <div class="project-card-body">
                 <p class="project-card-meta project-card-meta--status">서비스 중 · Android · Google Play 출시</p>
@@ -140,7 +162,9 @@
 
 <article class="project-card project-card--mobile" data-project-category="product" data-career-project-id="mori-cam">
               <a class="project-card-media" href="./projects/mori-cam.html" aria-label="MORI CAM 상세 보기">
-                <img width="390" height="844" src="./assets/mori_camera_sample_20261114.png" alt="MORI CAM에서 레몬과 파란 화병 샘플을 미리 보는 실제 카메라 화면" loading="lazy" />
+                <span class="project-photo">
+                  <img width="390" height="844" src="./assets/mori_camera_sample_20261114.png" alt="MORI CAM에서 레몬과 파란 화병 샘플을 미리 보는 실제 카메라 화면" loading="lazy" />
+                </span>
               </a>
               <div class="project-card-body">
                 <p class="project-card-meta project-card-meta--status">서비스 중 · Android · Google Play 정식 출시</p>
@@ -156,7 +180,9 @@
 
 <article class="project-card project-card--mobile" data-project-category="product" data-career-project-id="mirror-focus">
               <a class="project-card-media" href="./projects/mirror-focus.html" aria-label="미러루 상세 보기">
-                <img width="780" height="1688" src="./assets/mirror_brows_stack_20261204.png" alt="미러루에서 양쪽 눈썹을 위아래로 비교하는 화면 구성 예시(익명 도식)" loading="lazy" />
+                <span class="project-photo">
+                  <img width="780" height="1688" src="./assets/mirror_brows_stack_20261204.png" alt="미러루에서 양쪽 눈썹을 위아래로 비교하는 화면 구성 예시(익명 도식)" loading="lazy" />
+                </span>
               </a>
               <div class="project-card-body">
                 <p class="project-card-meta project-card-meta--status">서비스 중 · Android · Google Play 출시</p>
@@ -175,10 +201,12 @@
                 href="./projects/coteepet.html"
                 aria-label="COTEEPET 상세 보기"
               >
-                <img width="2370" height="1097" src="./assets/coteepet_ghost_download_20261003.jpg" alt="COTEEPET 고스트 Wisp Kkomi 미리보기와 다운로드" loading="lazy" />
+                <span class="project-photo">
+                  <img width="2370" height="1097" src="./assets/coteepet_ghost_download_20261003.jpg" alt="COTEEPET 고스트 Wisp Kkomi 미리보기와 다운로드" loading="lazy" />
+                </span>
               </a>
               <div class="project-card-body">
-                <p class="project-card-meta project-card-meta--status">폐기 · 웹 카탈로그</p>
+                <p class="project-card-meta project-card-meta--status">서비스 중지 · 웹 카탈로그</p>
                 <h3>COTEEPET</h3>
                 <p>Codex Pet 캐릭터를 검색하고 9가지 동작 미리보기·패키지 업로드·무료 다운로드를 제공하는 웹 카탈로그</p>
                 <div class="project-card-actions">
@@ -197,10 +225,12 @@
                 href="./projects/emotown.html"
                 aria-label="EMOTOWN 상세 보기"
               >
-                <img width="3387" height="1580" src="./assets/emotown_gallery_20261003.jpg" alt="EMOTOWN 이모티콘 갤러리" loading="lazy" />
+                <span class="project-photo">
+                  <img width="3387" height="1580" src="./assets/emotown_gallery_20261003.jpg" alt="EMOTOWN 이모티콘 갤러리" loading="lazy" />
+                </span>
               </a>
               <div class="project-card-body">
-                <p class="project-card-meta project-card-meta--status">폐기 · 웹 갤러리</p>
+                <p class="project-card-meta project-card-meta--status">서비스 중지 · 웹 갤러리</p>
                 <h3>EMOTOWN</h3>
                 <p>디자인 작업용 이모티콘 세트를 검색·분류하고 무료 다운로드와 제작자 이미지·ZIP 업로드를 제공하는 웹 갤러리</p>
                 <div class="project-card-actions">
@@ -219,10 +249,12 @@
                 href="./projects/virtual-mcu.html"
                 aria-label="Virtual MCU Training Environment 상세 보기"
               >
-                <img width="2370" height="1097" src="./assets/virtualmcu_circuit_20261003.jpg" alt="VMCU Lab의 MCU·모터 드라이버·DC 모터·NTC·UART 통합 실습 회로" loading="lazy" />
+                <span class="project-photo">
+                  <img width="2370" height="1097" src="./assets/virtualmcu_circuit_20261003.jpg" alt="VMCU Lab의 MCU·모터 드라이버·DC 모터·NTC·UART 통합 실습 회로" loading="lazy" />
+                </span>
               </a>
               <div class="project-card-body">
-                <p class="project-card-meta project-card-meta--status">검토 중 · 웹 실습 도구</p>
+                <p class="project-card-meta project-card-meta--status">서비스 예정 · 웹 실습 도구</p>
                 <h3>Virtual MCU Training Environment</h3>
                 <p>C 펌웨어·DC 모터 회로·센서 입력을 연결하고, 레지스터와 학습 문서로 제어 흐름을 익히는 브라우저 실습 서비스</p>
                 <div class="project-card-actions">
@@ -237,10 +269,12 @@
 
 <article class="project-card" data-project-category="product" data-career-project-id="saigyeol-chat-analysis">
               <a class="project-card-media" href="./projects/saigyeol-chat-analysis.html" aria-label="대화 분석 상세 보기">
-                <img width="1440" height="1000" src="./assets/chat_report_20260908.png" alt="대화 분석 가상 대화 통계·연결 결과 화면" loading="lazy" />
+                <span class="project-photo">
+                  <img width="1440" height="1000" src="./assets/chat_report_20260908.png" alt="대화 분석 가상 대화 통계·연결 결과 화면" loading="lazy" />
+                </span>
               </a>
               <div class="project-card-body">
-                <p class="project-card-meta project-card-meta--status">검토 중 · 개발 중 · 앱</p>
+                <p class="project-card-meta project-card-meta--status">서비스 예정 · 개발 중 · 앱</p>
                 <h3>대화 분석</h3>
                 <p>카카오톡 TXT에서 참여자별 통계·표현 신호·대화 연결과 원문 근거를 보여주는 개발 중인 앱</p>
                 <div class="project-card-actions"><a href="./projects/saigyeol-chat-analysis.html">자세히 보기 →</a></div>
@@ -249,10 +283,12 @@
 
 <article class="project-card" data-project-category="product" data-career-project-id="doll-toss">
               <a class="project-card-media" href="./projects/doll-toss.html" aria-label="Doll Toss 상세 보기">
-                <img width="1440" height="1000" src="./assets/doll_toss_intro_20261113.png" alt="개발 중인 Doll Toss의 3D 집게와 인형이 보이는 게임 시작 화면" loading="lazy" />
+                <span class="project-photo">
+                  <img width="1440" height="1000" src="./assets/doll_toss_intro_20261113.png" alt="개발 중인 Doll Toss의 3D 집게와 인형이 보이는 게임 시작 화면" loading="lazy" />
+                </span>
               </a>
               <div class="project-card-body">
-                <p class="project-card-meta project-card-meta--status">검토 중 · 개발 중 · 3D 게임</p>
+                <p class="project-card-meta project-card-meta--status">서비스 예정 · 개발 중 · 3D 게임</p>
                 <h3>Doll Toss</h3>
                 <p>3D 집게를 조작해 인형을 뽑고 스테이지와 인형 도감을 진행하는 개발 중인 인형뽑기 게임</p>
                 <div class="project-card-actions">
